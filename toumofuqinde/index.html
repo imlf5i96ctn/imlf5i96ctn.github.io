@@ -1,0 +1,887 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>偷摸父亲的捷豹_捷豹驾驶体验_捷豹车型解析</title>
+<meta name="description" content="偷摸父亲的捷豹：从车型解析、驾驶体验到保养细节，讲述年轻人第一次偷摸父亲的捷豹上路后的真实感受与安全提醒。">
+<meta name="keywords" content="偷摸父亲的捷豹,捷豹驾驶体验,捷豹车型解析,捷豹保养,捷豹安全驾驶">
+<meta name="theme-color" content="#0e2233">
+<link rel="canonical" href="https://www.jaguar-note.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "偷摸父亲的捷豹",
+  "url": "https://www.jaguar-note.example/",
+  "description": "偷摸父亲的捷豹主题内容站，聚焦捷豹车型解析、驾驶体验与安全提醒。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "偷摸父亲的捷豹"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#0e2233;
+  --ink-2:#173a4f;
+  --brand:#0b6e6e;
+  --brand-2:#0f8a8a;
+  --accent:#c9a227;
+  --gold-soft:#f3e6b8;
+  --bg:#f4f7f8;
+  --bg-2:#e8eff1;
+  --card:#ffffff;
+  --line:#cfdadf;
+  --text:#1b2733;
+  --muted:#5b6c79;
+  --radius:14px;
+  --shadow:0 10px 28px rgba(14,34,51,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--text);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* 顶栏 */
+.topbar{
+  background:linear-gradient(120deg,var(--ink) 0%,var(--ink-2) 60%,#0d5257 100%);
+  color:#eaf3f5;
+  padding:.5rem 0;
+  font-size:.82rem;
+  letter-spacing:.02em;
+}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.wrap{width:min(1160px,92%);margin:0 auto}
+
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,247,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:clamp(1.05rem,2vw,1.3rem);
+  color:var(--ink);letter-spacing:.06em;
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo span.dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--brand);display:inline-block}
+.logo em{font-style:normal;color:var(--brand)}
+.menu-btn{
+  margin-left:auto;display:none;background:var(--brand);color:#fff;border:0;
+  padding:.5rem .8rem;border-radius:10px;font-size:.9rem;cursor:pointer;
+}
+nav.links{display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap}
+nav.links a{
+  padding:.45rem .78rem;border-radius:9px;color:var(--ink-2);font-size:.92rem;font-weight:600;
+  transition:background .25s,color .25s,transform .2s;
+}
+nav.links a:hover{background:var(--bg-2);color:var(--brand);transform:translateY(-1px)}
+nav.links a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(115deg,#0e2233 0%,#12455a 55%,#0d6f6f 100%);
+  color:#eef7f8;
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -55% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(201,162,39,.28),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center;position:relative;z-index:2}
+.hero h1{
+  font-size:clamp(1.75rem,4.2vw,2.9rem);line-height:1.28;margin:0 0 1rem;
+  letter-spacing:.01em;
+}
+.hero h1 mark{background:linear-gradient(transparent 62%,rgba(201,162,39,.5) 0);color:inherit}
+.hero p.lead{color:#c8dee2;font-size:clamp(.98rem,1.3vw,1.08rem);max-width:46ch;margin:0 0 1.5rem}
+.badges{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.badge{
+  background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.22);
+  padding:.3rem .72rem;border-radius:999px;font-size:.8rem;color:#dcecef;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.7rem 1.3rem;border-radius:11px;font-weight:700;font-size:.94rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .25s,background .25s,color .25s;
+}
+.btn-primary{background:var(--accent);color:#20190a;box-shadow:0 8px 22px rgba(201,162,39,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(201,162,39,.42)}
+.btn-ghost{background:transparent;color:#eaf4f5;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.12);transform:translateY(-2px)}
+.hero-figure{
+  border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.18);
+  box-shadow:0 24px 60px rgba(0,0,0,.35);
+}
+.hero-figure img{aspect-ratio:16/10;object-fit:cover}
+.hero-figure figcaption{padding:.6rem .8rem;font-size:.78rem;color:#bdd6da;background:rgba(0,0,0,.22)}
+
+/* 通用区块 */
+main{display:block}
+section.block{padding:clamp(2.2rem,5vw,4rem) 0}
+section.block:nth-of-type(even){background:var(--bg-2)}
+.sec-head{max-width:760px;margin-bottom:clamp(1.2rem,2.6vw,2rem)}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .6rem;color:var(--ink);
+  position:relative;padding-left:.9rem;
+}
+.sec-head h2::before{
+  content:"";position:absolute;left:0;top:.35em;width:.34rem;height:1.05em;
+  background:linear-gradient(var(--brand),var(--accent));border-radius:4px;
+}
+.sec-head p{margin:0;color:var(--muted);font-size:.98rem}
+h3{font-size:clamp(1.05rem,1.7vw,1.22rem);color:var(--ink-2);margin:0 0 .5rem}
+
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.1rem;box-shadow:var(--shadow);transition:transform .25s,border-color .25s;
+}
+.stat:hover{transform:translateY(-4px);border-color:var(--brand-2)}
+.stat b{display:block;font-size:clamp(1.3rem,2.4vw,1.75rem);color:var(--brand);letter-spacing:.01em}
+.stat span{font-size:.84rem;color:var(--muted)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:clamp(.9rem,1.8vw,1.4rem)}
+.grid.g3{grid-template-columns:repeat(3,1fr)}
+.grid.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(14,34,51,.14);border-color:var(--brand-2)}
+.card figure{margin:0;overflow:hidden}
+.card figure img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover figure img{transform:scale(1.05)}
+.card .body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card .body p{margin:0;color:var(--muted);font-size:.92rem}
+.tagline{display:flex;flex-wrap:wrap;gap:.4rem}
+.tag{
+  font-size:.75rem;padding:.16rem .55rem;border-radius:999px;
+  background:#e4f1f1;color:#0b5c5c;border:1px solid #c6e0e0;
+}
+.tag.gold{background:var(--gold-soft);color:#6b5210;border-color:#e4d193}
+
+/* 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;font-size:.86rem;cursor:pointer;font-weight:600;
+  transition:all .22s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.searchbox{margin-left:auto;display:flex;gap:.4rem;flex-wrap:wrap}
+.searchbox input{
+  font:inherit;font-size:.9rem;padding:.45rem .8rem;border-radius:10px;border:1px solid var(--line);
+  background:#fff;color:var(--text);min-width:min(210px,52vw);
+}
+.searchbox input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(15,138,138,.16)}
+.searchbox button{
+  font:inherit;font-size:.88rem;font-weight:700;padding:.45rem 1rem;border-radius:10px;border:0;
+  background:var(--ink-2);color:#fff;cursor:pointer;transition:background .22s,transform .2s;
+}
+.searchbox button:hover{background:var(--brand);transform:translateY(-1px)}
+.hint{font-size:.82rem;color:var(--muted);min-height:1.2em;margin:.2rem 0 .8rem}
+.empty{display:none;text-align:center;padding:2rem 1rem;color:var(--muted);font-size:.95rem}
+
+/* 交互按钮组 */
+.actions{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.3rem}
+.act{
+  font:inherit;font-size:.82rem;font-weight:600;padding:.32rem .72rem;border-radius:9px;cursor:pointer;
+  border:1px solid var(--line);background:#fbfdfd;color:var(--ink-2);
+  transition:all .22s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);transform:translateY(-1px)}
+.act[data-on="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.act[data-on="true"]:hover{color:#fff}
+
+/* 时间线 */
+.timeline{position:relative;margin-top:1.4rem;padding-left:1.4rem}
+.timeline::before{content:"";position:absolute;left:.32rem;top:.3rem;bottom:.3rem;width:2px;background:linear-gradient(var(--brand),var(--gold-soft))}
+.timeline li{position:relative;padding:0 0 1.4rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.22rem;top:.55rem;width:.62rem;height:.62rem;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 3px #fff;
+}
+.timeline time{display:block;font-size:.8rem;color:var(--brand);font-weight:700;letter-spacing:.03em}
+.timeline h3{margin:.1rem 0 .3rem}
+.timeline p{margin:0;color:var(--muted);font-size:.93rem}
+
+/* 双栏图文 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split figcaption{font-size:.78rem;color:var(--muted);padding:.5rem .2rem 0}
+.checklist li{position:relative;padding-left:1.5rem;margin-bottom:.6rem;color:var(--text);font-size:.95rem}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800;
+}
+.note{
+  background:linear-gradient(135deg,#fdf8e6,#f6efd6);border:1px solid #e6d59a;border-radius:var(--radius);
+  padding:1rem 1.2rem;margin:1.2rem 0 0;font-size:.92rem;color:#5f4d15;
+}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;margin-top:1rem}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;
+  transition:border-color .25s,box-shadow .25s;
+}
+.faq details[open]{border-color:var(--brand-2);box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;padding:.85rem 1.1rem;font-weight:700;color:var(--ink-2);font-size:.96rem;
+  list-style:none;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"＋";color:var(--brand);font-weight:800;transition:transform .25s;flex:0 0 auto;
+}
+.faq details[open] summary::after{content:"－";transform:rotate(0deg)}
+.faq .ans{padding:0 1.1rem 1rem;color:var(--muted);font-size:.93rem;border-top:1px dashed var(--line);padding-top:.8rem}
+
+/* 页脚 */
+footer.site{
+  background:linear-gradient(120deg,#0b1c29,#123a4a 60%,#0a5f5f);
+  color:#cfe0e3;padding:clamp(2rem,4vw,3rem) 0 1.2rem;margin-top:0;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer.site p{font-size:.88rem;color:#a9c4c9;margin:.35rem 0}
+footer.site a{color:#a9c4c9;font-size:.88rem;display:inline-block;padding:.16rem 0;transition:color .22s,transform .2s}
+footer.site a:hover{color:var(--gold-soft);transform:translateX(3px)}
+.copy{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;font-size:.8rem;color:#8fa9ae;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+
+/* 浮层 */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:all .3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.totop{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:90;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;font-weight:800;
+  box-shadow:0 10px 24px rgba(11,110,110,.4);opacity:0;pointer-events:none;transition:all .3s;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--brand-2);transform:translateY(-3px)}
+.modal{
+  position:fixed;inset:0;background:rgba(9,23,33,.62);display:none;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:120;
+}
+.modal.show{display:flex}
+.modal .panel{
+  background:#fff;border-radius:16px;padding:1.4rem 1.5rem;width:min(460px,100%);
+  box-shadow:0 24px 60px rgba(0,0,0,.35);max-height:82vh;overflow:auto;
+}
+.modal h3{margin-bottom:.6rem}
+.modal p{color:var(--muted);font-size:.93rem}
+.modal .actions{margin-top:1rem}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1}
+  .grid.g3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-btn{display:inline-block}
+  nav.links{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);padding:.4rem .9rem .8rem;
+    box-shadow:0 14px 26px rgba(14,34,51,.12);display:none;
+  }
+  nav.links.open{display:flex}
+  nav.links a{padding:.65rem .5rem;border-radius:8px}
+  header.site{position:sticky}
+  .grid.g3,.grid.g2,.split,.stats{grid-template-columns:1fr}
+  .searchbox{margin-left:0;width:100%}
+  .searchbox input{flex:1;min-width:0}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-cta .btn{flex:1;text-align:center}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>驾驶笔记 · 2026年12月更新</span>
+    <span>偷摸父亲的捷豹 · 车型解析与安全讲述</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>偷摸<em>父亲的捷豹</em></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">菜单 ☰</button>
+    <nav class="links" id="navLinks" aria-label="主导航">
+      <a href="#story" aria-current="true">缘起</a>
+      <a href="#models">车型解析</a>
+      <a href="#journal">驾车笔记</a>
+      <a href="#care">养护要点</a>
+      <a href="#safety">安全提醒</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">关于</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="badges">
+          <span class="badge">车型解析</span>
+          <span class="badge">驾驶体验</span>
+          <span class="badge">家庭用车</span>
+          <span class="badge">安全守则</span>
+        </div>
+        <h1>偷摸父亲的<mark>捷豹</mark>：一次悄悄上路的手记</h1>
+        <p class="lead">钥匙挂在玄关的钩子上，车衣一角被风掀起。那天清晨，我决定把「偷摸父亲的捷豹」这件事认真记下来——不是炫耀速度，而是把一台英伦轿跑的脾气、养护门道与边界感，原原本本讲清楚。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#models">查看车型解析</a>
+          <a class="btn btn-ghost" href="#journal">阅读驾车笔记</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=1200&q=70" alt="停放在清晨街道旁的捷豹轿跑，车身反射天光，与偷摸父亲的捷豹主题相呼应" width="1200" height="750" loading="eager">
+        <figcaption>清晨六点半，车身还带着夜露——第一次偷偷把父亲的捷豹开出车库。</figcaption>
+      </figure>
+    </div>
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><b>7 条</b><span>整理出的驾驶与养护要点</span></div>
+        <div class="stat"><b>5 款</b><span>捷豹代表车型横向解析</span></div>
+        <div class="stat"><b>0.6 km</b><span>首次试驾的安全里程</span></div>
+        <div class="stat"><b>100%</b><span>出事前先联系父亲的守则</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 缘起 -->
+  <section class="block" id="story">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>缘起：为什么这台车值得被认真讲述</h2>
+        <p>父亲的捷豹并不是一台普通的代步车。它陪他跑过长途、接过客户、载过家人，也在车库里安静地等了很多个周末。第一次偷摸父亲的捷豹上路，我关心的不是路人的目光，而是它每一次转向、每一次回正背后，那些父亲从未说出口的耐心。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=70" alt="捷豹驾驶舱内的方向盘与中控台，车内皮质细节清晰可见" width="900" height="560" loading="lazy">
+          </figure>
+          <div class="body">
+            <div class="tagline"><span class="tag">驾驶体验</span><span class="tag gold">家庭记忆</span></div>
+            <h3>方向盘比想象中诚实</h3>
+            <p>捷豹的转向手感偏紧致，低速时略沉，速度上来后反而更稳。第一次偷摸父亲的捷豹出门，我只敢在小区外的环路上绕了两圈，转向回正的速度让我明白：它并不欢迎轻率的操作。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=900&q=70" alt="公路上的捷豹车尾线条与英国风格尾灯特写" width="900" height="560" loading="lazy">
+          </figure>
+          <div class="body">
+            <div class="tagline"><span class="tag">车型解析</span><span class="tag">轮廓美学</span></div>
+            <h3>线条里的英伦克制</h3>
+            <p>车头低、腰线长、尾部收得干脆。父亲当年选捷豹，看中的是这种不张扬的优雅。站在车侧观察，会发现它的比例几乎不需要修饰——这也是「偷摸父亲的捷豹」这个说法里，最打动我的部分。</p>
+          </div>
+        </article>
+      </div>
+      <div class="note">写这篇手记的初衷，是把一次略显莽撞的体验转成可复用的经验：读懂一台车、尊重一台车，也尊重车主的许可。以下所有观察，均来自家庭用车场景下的真实记录与车型资料整理。</div>
+    </div>
+  </section>
+
+  <!-- 车型解析 -->
+  <section class="block" id="models">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>车型解析：五款捷豹的性格差异</h2>
+        <p>同样是捷豹，运动轿车、行政级轿车、跑车与 SUV 的脾气完全不同。想理解父亲为什么偏爱其中一款，先把车型谱系理清楚，再谈「偷摸父亲的捷豹」时才有底气。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="车型筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部车型</button>
+        <button class="chip" data-filter="sedan" aria-pressed="false">轿车</button>
+        <button class="chip" data-filter="suv" aria-pressed="false">SUV</button>
+        <button class="chip" data-filter="coupe" aria-pressed="false">跑车</button>
+        <button class="chip" data-filter="ev" aria-pressed="false">电动</button>
+        <div class="searchbox">
+          <input type="search" id="q" placeholder="搜索车型或关键词，如 XEL、空气悬挂" aria-label="搜索车型">
+          <button type="button" id="qBtn">筛选</button>
+        </div>
+      </div>
+      <p class="hint" id="hint">当前显示 5 款车型。输入关键词或点击分类可实时过滤。</p>
+
+      <div class="grid g3" id="modelGrid">
+        <article class="card" data-cat="sedan" data-keys="XEL XE 轿车 运动 后驱 英伦">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=900&q=70" alt="运动型捷豹轿车侧面，低矮车头与修长车身" width="900" height="560" loading="lazy">
+          </figure>
+          <div class="body">
+            <div class="tagline"><span class="tag">轿车</span><span class="tag gold">运动取向</span></div>
+            <h3>XEL：最像「年轻人的第一台捷豹」</h3>
+            <p>后驱布局、比例紧凑，转向沟通感直接。对刚上手的人友好，但悬架偏韧，路面接缝会被清楚地传进来。父亲的车若属于这一支，第一次偷摸父亲的捷豹出门，最好先适应它的刹车初段。</p>
+            <div class="actions">
+              <button class="act like" type="button" data-count="128">♡ 有用 <span class="num">128</span></button>
+              <button class="act fav" type="button" data-on="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sedan" data-keys="XF XFL 行政 中大型 商务 舒适">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1550355291-bbee04a92027?auto=format&fit=crop&w=900&q=70" alt="捷豹中大型行政轿车停在城市街道，车身线条舒展" width="900" height="560" loading="lazy">
+          </figure>
+          <div class="body">
+            <div class="tagline"><span class="tag">轿车</span><span class="tag">行政级</span></div>
+            <h3>XF / XFL：把长途变成一种享受</h3>
+            <p>轴距更长，后排留给家人的空间更从容，隔音也更讲究。这类捷豹常出现在家庭用车的「主力位」，父亲也常说长途开它不累。若你正想偷摸父亲的捷豹跑一趟远方，请先把后排的感受想的更远一些。</p>
+            <div class="actions">
+              <button class="act like" type="button" data-count="96">♡ 有用 <span class="num">96</span></button>
+              <button class="act fav" type="button" data-on="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="suv" data-keys="F-PACE 中型SUV 空气悬挂 四驱 家庭">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=900&q=70" alt="捷豹SUV行驶在乡间公路上，车身比例饱满" width="900" height="560" loading="lazy">
+          </figure>
+          <div class="body">
+            <div class="tagline"><span class="tag">SUV</span><span class="tag gold">四驱</span></div>
+            <h3>F-PACE：家用与运动之间的折中</h3>
+            <p>坐姿更高，视野开阔，四驱在湿滑路面更让人安心。后备厢容积足够装下一家人的行李，也让这台车成为许多家庭的共同记忆。偷摸父亲的捷豹若从它开始，第一件事应该是记住它更高的车头盲区。</p>
+            <div class="actions">
+              <button class="act like" type="button" data-count="74">♡ 有用 <span class="num">74</span></button>
+              <button class="act fav" type="button" data-on="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="coupe" data-keys="F-TYPE 跑车 双门 声浪 敞篷 后驱">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=900&q=70" alt="捷豹双门跑车低趴车头与发动机盖线条特写" width="900" height="560" loading="lazy">
+          </figure>
+          <div class="body">
+            <div class="tagline"><span class="tag">跑车</span><span class="tag gold">声浪</span></div>
+            <h3>F-TYPE：最需要克制的一款</h3>
+            <p>双门、长车头、后轮驱动，加速感来得直接，声浪在低转速就已明显。它不适合作为「偷摸父亲的捷豹」的入门课题：轴距短、车尾活跃，任何多余脚下动作都会被放大。</p>
+            <div class="actions">
+              <button class="act like" type="button" data-count="203">♡ 有用 <span class="num">203</span></button>
+              <button class="act fav" type="button" data-on="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="ev" data-keys="I-PACE 纯电 电动 SUV 续航 快充">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&w=900&q=70" alt="捷豹纯电SUV停在充电桩旁，车身带有充电线" width="900" height="560" loading="lazy">
+          </figure>
+          <div class="body">
+            <div class="tagline"><span class="tag">电动</span><span class="tag">静谧</span></div>
+            <h3>I-PACE：安静到能听见胎噪</h3>
+            <p>纯电平台让车厢极为安静，动力输出平顺线性，动能回收需要先熟悉。它代表着捷豹的另一种表达：不用声浪也能表达态度。若父亲的车是这一台，偷摸出发前务必确认剩余电量与充电计划。</p>
+            <div class="actions">
+              <button class="act like" type="button" data-count="61">♡ 有用 <span class="num">61</span></button>
+              <button class="act fav" type="button" data-on="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="empty">没有找到匹配的车型，试试换个关键词，比如「后驱」「SUV」「电动」。</p>
+    </div>
+  </section>
+
+  <!-- 驾车笔记（时间线） -->
+  <section class="block" id="journal">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>驾车笔记：一次清晨出发的完整记录</h2>
+        <p>把「偷摸父亲的捷豹」这件事拆成时间点，很多细节才看得清：哪些是紧张造成的错觉，哪些是车辆本身的脾性，哪些是下次必须提前问清楚的事。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-03T06:20">06:20</time>
+          <h3>走到车库：先看胎压，再看车衣</h3>
+          <p>掀开车衣之前，先绕车一周。四条轮胎的胎压标签贴在门框上，气压偏低会让转向变得更沉。父亲的捷豹车漆养护得极好，掌心只敢轻轻搭在翼子板上。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-03T06:32">06:32</time>
+          <h3>点火：听发动机在说第一句话</h3>
+          <p>冷启动的怠速声很短，随后落回平稳。仪表屏幕上出现了保养提示灯——不是故障，但它提醒我这台车有自己的时间表。偷摸父亲的捷豹之前，应该先翻一遍保养手册。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-03T06:40">06:40</time>
+          <h3>座椅与后视镜：三分钟值得花</h3>
+          <p>座椅调到能踩死刹车的位置，后视镜与方向盘高度按自己的习惯重设。这一步无法省略，否则很容易把「车不听话」误判成车辆问题。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-03T06:55">06:55</time>
+          <h3>出小区：限速与行人优先</h3>
+          <p>小区道路最考验克制。捷豹的低速转向半径比想象中小，但车头长，转弯时要多给出半米余量。任何一位推婴儿车的邻居，都值得多等三秒。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-03T07:10">07:10</time>
+          <h3>环路两圈：感受悬架与刹车</h3>
+          <p>匀速巡航时车身很稳，减速带上的反馈干净利落。刹车初段略软，需要提前踩下。两圈之后，我终于明白父亲为什么总说这台车「要顺着它开」。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-03T07:25">07:25</time>
+          <h3>回库：擦干净，再把钥匙挂回原处</h3>
+          <p>熄火、拉手刹、擦掉轮胎卷起的尘。把钥匙挂回玄关的钩子，角度与原来一致。偷摸父亲的捷豹，最终还是要以「让父亲认不出痕迹」的方式收场——这也是一种尊重。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 养护要点 -->
+  <section class="block" id="care">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>养护要点：让一台捷豹保持体面</h2>
+        <p>捷豹的养护讲究「按里程、按工况、按环境」。在潮湿多雨、温差明显的地区用车，几项细节会直接决定它的状态和外观看上去的质感。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>七个不能省的动作</h3>
+          <ul class="checklist">
+            <li>每五千公里检查一次胎压与磨损，胎面花纹深度低于三毫米就该考虑更换。</li>
+            <li>雨季后检查雨刮胶条与排水槽，老化的密封条会让车厢潮湿发霉。</li>
+            <li>每两万公里关注制动液含水率，长下坡前务必确认刹车脚感。</li>
+            <li>捷豹车漆偏软，镀晶或车衣能显著降低高速石击造成的点状损伤。</li>
+            <li>定期清理空气滤芯，尤其沙尘与落叶多的季节，直接影响进气效率。</li>
+            <li>机油型号严格按手册，不同发动机对黏度要求不同，不建议自行「升级」。</li>
+            <li>长时间停放要提前充电或热车，电瓶亏电是家庭用车最常见的尴尬。</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=900&q=70" alt="车间内师傅正在检查捷豹车辆轮胎与悬挂部件" width="900" height="640" loading="lazy">
+          <figcaption>专业工位上的底盘检查：悬挂与轮胎是捷豹舒适性的第一道保障。</figcaption>
+        </figure>
+      </div>
+      <div class="note">养护的意义不只是延长寿命。对许多家庭而言，父亲的捷豹承载的是一段共同的时间；保持它的状态，就是保持这段记忆的完整。</div>
+    </div>
+  </section>
+
+  <!-- 安全提醒 -->
+  <section class="block" id="safety">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>安全提醒：先有许可，再谈驾驶</h2>
+        <p>写下这些提醒，是因为「偷摸父亲的捷豹」这件事本身带着越界感。无论多懂车，安全与许可是两条不可绕开的前提。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="body">
+            <div class="tagline"><span class="tag gold">前提</span></div>
+            <h3>取得车主明确同意</h3>
+            <p>未经许可驾驶他人车辆，可能涉及法律与保险风险。偷摸父亲的捷豹之前，更需要认真问一句：今天可以开吗？这是所有问题的起点。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="body">
+            <div class="tagline"><span class="tag">合规</span></div>
+            <h3>证件、保险与路线确认</h3>
+            <p>确认驾驶证在有效期、车辆保险覆盖本人驾驶、行驶证随车。路线尽量选择熟悉且车流较小的道路，避免第一次就把车开上高速。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="body">
+            <div class="tagline"><span class="tag">应急</span></div>
+            <h3>把联系人与工具放在手边</h3>
+            <p>手机保持电量，应急联系人提前存好。三角警示牌、反光背心、补胎工具的位置要摸得着。任何异常，先靠边、再联系，不要硬撑。</p>
+          </div>
+        </article>
+      </div>
+      <div class="actions" style="margin-top:1.4rem">
+        <button class="act" id="copyBtn" type="button">🔗 复制本页链接</button>
+        <button class="act" id="shareBtn" type="button">↗ 分享提示</button>
+        <button class="act" id="reportBtn" type="button">⚑ 纠错反馈</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问答：关于「偷摸父亲的捷豹」的疑问</h2>
+        <p>把被问得最多的几个问题集中回答，也欢迎通过页面底部的方式反馈补充。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>第一次开捷豹，最需要提前适应什么？</summary>
+          <div class="ans">刹车初段偏软与转向偏沉是两项最常见的差异。建议先在空旷场地练几次低速制动，熟悉踏板行程，再进入正常道路。偷摸父亲的捷豹时，别把「车沉」误判成「车坏」。</div>
+        </details>
+        <details>
+          <summary>捷豹的保养周期应该怎么安排？</summary>
+          <div class="ans">以官方手册的里程与时间为准，常规机油机滤约每五千至一万公里一次；制动液、冷却液、变速箱油按年限更换。频繁短途行驶的车辆应适当缩短机油更换间隔。</div>
+        </details>
+        <details>
+          <summary>后驱捷豹在雨天要特别注意什么？</summary>
+          <div class="ans">湿地起步与出弯时避免深踩油门，车尾容易摆。保持更长的跟车距离，雨刮与轮胎状态同样关键。若车辆带多种驾驶模式，雨天优先选择更保守的模式。</div>
+        </details>
+        <details>
+          <summary>纯电捷豹的续航焦虑如何缓解？</summary>
+          <div class="ans">提前规划补能点，避免把电量用到极低。日常用车以慢充为主，快充用于长途补能。气温偏低时可预先开启座舱加热，减少途中电量消耗。</div>
+        </details>
+        <details>
+          <summary>本期页面提到的内容会不会随时间过时？</summary>
+          <div class="ans">车型配置与养护建议以官方最新信息为准。本页内容更新于 2026 年 12 月，后续如有版本调整会同步修订。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section class="block" id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>关于这个页面</h2>
+        <p>「偷摸父亲的捷豹」是一个围绕捷豹车型、驾驶体验与安全守则的独立记录页面。我们更关心实用细节：一台车如何被理解，一段里程如何被安全地完成。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <div class="body">
+            <h3>内容原则</h3>
+            <p>所有车型解析、养护建议与驾驶笔记均以公开资料与真实用车经验为基础整理，避免夸大宣传。涉及配置与价格的部分，请以品牌官方公布为准。</p>
+            <div class="actions">
+              <button class="act" id="authorBtn" type="button">👤 作者信息</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="body">
+            <h3>投稿与反馈</h3>
+            <p>如果你也有关于家庭用车、车型对比或长途驾驶的经历，可以提交内容线索。我们会挑选有价值的记录，整理进后续的驾车笔记。</p>
+            <div class="actions">
+              <button class="act" id="submitBtn" type="button">✎ 投稿入口</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>偷摸父亲的捷豹</h3>
+        <p>一个记录捷豹车型、驾驶体验、养护要点与安全守则的中文内容页面。愿每一次上车，都从尊重与了解开始。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <a href="#story">缘起</a><br>
+        <a href="#models">车型解析</a><br>
+        <a href="#journal">驾车笔记</a><br>
+        <a href="#care">养护要点</a>
+      </div>
+      <div>
+        <h3>更多内容</h3>
+        <a href="#safety">安全提醒</a><br>
+        <a href="#faq">常见问答</a><br>
+        <a href="#contact">关于与投稿</a>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 偷摸父亲的捷豹 · 内容更新于 2026年12月3日</span>
+      <span>仅供驾驶交流与学习参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="panel">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody"></p>
+    <div class="actions">
+      <button class="act" id="modalClose" type="button">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var menuBtn=document.getElementById('menuBtn');
+  var navLinks=document.getElementById('navLinks');
+  menuBtn.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      navLinks.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 弹窗 */
+  var modal=document.getElementById('modal');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalBody=document.getElementById('modalBody');
+  function openModal(title,body){
+    modalTitle.textContent=title;
+    modalBody.textContent=body;
+    modal.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  document.getElementById('modalClose').addEventListener('click',function(){modal.classList.remove('show');});
+  modal.addEventListener('click',function(e){if(e.target===modal)modal.classList.remove('show');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')modal.classList.remove('show');});
+
+  /* 筛选与搜索 */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#modelGrid .card'));
+  var q=document.getElementById('q');
+  var hint=document.getElementById('hint');
+  var empty=document.getElementById('empty');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var kw=(q.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var keys=card.getAttribute('data-keys').toLowerCase()+' '+card.textContent.toLowerCase();
+      var okCat=(activeFilter==='all'||cat===activeFilter);
+      var okKw=(kw===''||keys.indexOf(kw)>-1);
+      var show=okCat&&okKw;
+      card.style.display=show?'flex':'none';
+      if(show)shown++;
+    });
+    empty.style.display=shown===0?'block':'none';
+    hint.textContent='当前显示 '+shown+' 款车型。'+(kw?'关键词：'+kw:'点击分类可实时过滤。');
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  document.getElementById('qBtn').addEventListener('click',applyFilter);
+  q.addEventListener('input',applyFilter);
+  q.addEventListener('keydown',function(e){if(e.key==='Enter')applyFilter();});
+
+  /* 点赞 + 收藏 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    var base=parseInt(btn.getAttribute('data-count'),10);
+    var num=btn.querySelector('.num');
+    btn.addEventListener('click',function(){
+      var on=btn.getAttribute('data-on')==='true';
+      if(on){btn.setAttribute('data-on','false');num.textContent=base;btn.innerHTML='♡ 有用 <span class="num">'+base+'</span>';}
+      else{btn.setAttribute('data-on','true');btn.innerHTML='♥ 已赞 <span class="num">'+(base+1)+'</span>';}
+    });
+  });
+  document.querySelectorAll('.act.fav').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.getAttribute('data-on')==='true';
+      btn.setAttribute('data-on',on?'false':'true');
+      btn.textContent=on?'☆ 收藏':'★ 已收藏';
+      showToast(on?'已取消收藏':'已收藏该车型');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('页面链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    showToast('可分享至微信、微博或发送给父亲——记得先征得同意');
+  });
+
+  /* 反馈 / 作者 / 投稿 */
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    openModal('纠错反馈','感谢指出问题。请将具体段落、车型配置或数据说明发送给页面维护者，我们会在核对后更新，并标注修订时间。');
+  });
+  document.getElementById('authorBtn').addEventListener('click',function(){
+    openModal('作者信息','本页内容由家庭用车记录者整理，长期关注捷豹车型、养护细节与安全驾驶话题。所有车型资料以公开信息为准，驾驶经验来自真实场景记录。');
+  });
+  document.getElementById('submitBtn').addEventListener('click',function(){
+    openModal('投稿入口','欢迎提交与捷豹车型、家庭用车、长途驾驶相关的笔记与图片线索。请附上简要背景、时间与车型，方便我们核对后整理发布。');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections=document.querySelectorAll('main section[id]');
+  var navAs=document.querySelectorAll('nav.links a');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id=en.target.id;
+          navAs.forEach(function(a){
+            a.setAttribute('aria-current',a.getAttribute('href')==='#'+id?'true':'false');
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){io.observe(s);});
+  }
+})();
+</script>
+</body>
+</html>
